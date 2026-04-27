@@ -1,0 +1,446 @@
+{
+  "Common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "create": "Create",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "filter": "Filter",
+    "clearFilters": "Clear filters",
+    "applyFilters": "Apply filters",
+    "noResults": "No results found",
+    "required": "Required",
+    "optional": "Optional",
+    "approve": "Approve",
+    "reject": "Reject",
+    "requestChanges": "Request changes",
+    "status": "Status",
+    "actions": "Actions",
+    "close": "Close",
+    "confirm": "Confirm",
+    "error": "An error occurred",
+    "success": "Success",
+    "saveDraft": "Save draft",
+    "submitForApproval": "Submit for approval",
+    "all": "All",
+    "notProvided": "Not provided",
+    "uploadFile": "Upload file",
+    "changeFile": "Change file",
+    "removeFile": "Remove file",
+    "dragDropFile": "Drag and drop or click to upload",
+    "or": "or",
+    "viewAll": "View all",
+    "and": "and",
+    "export": "Export",
+    "reset": "Reset",
+    "newEntry": "+ New Entry",
+    "from": "From",
+    "to": "To",
+    "today": "Today",
+    "last7Days": "Last 7 Days",
+    "last14Days": "Last 14 Days",
+    "last30Days": "Last 30 Days",
+    "last90Days": "Last 90 Days",
+    "custom": "Custom"
+  },
+  "Auth": {
+    "signIn": "Sign In",
+    "signInSubtitle": "Welcome back to {tenantName}",
+    "signUp": "Create Account",
+    "signUpSubtitle": "Join {tenantName}",
+    "verifyAccount": "Verify Account",
+    "verifyAccountSubtitle": "Enter the OTP sent to {identifier}",
+    "email": "Email Address",
+    "emailPlaceholder": "you@example.com",
+    "emailOrPhone": "Email or Phone",
+    "emailOrPhonePlaceholder": "email@example.com or +1 555 0100",
+    "emailPhoneUsername": "Email, Phone, or Username",
+    "emailPhoneUsernamePlaceholder": "email@example.com, phone, or username",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "John Doe",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+1 555 0100",
+    "password": "Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "firstNamePlaceholder": "John",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Doe",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signInLink": "Sign in",
+    "signUpLink": "Sign up",
+    "termsConsent": "I agree to the Terms of Service and Privacy Policy.",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy",
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "sendOtpButton": "Send OTP",
+    "verifyOtpButton": "Verify OTP",
+    "resetPasswordButton": "Reset Password",
+    "resendOtp": "Resend OTP",
+    "otpCode": "OTP Code",
+    "backToLogin": "Back to Login",
+    "registerFailed": "Registration failed",
+    "otpSendFailed": "OTP could not be sent",
+    "otpVerifyFailed": "OTP verification failed",
+    "otpResendFailed": "OTP could not be resent",
+    "resetPasswordFailed": "Password reset failed",
+    "byClickingContinue": "By clicking continue, you agree to our",
+    "forgotPasswordSteps": {
+      "identifier": {
+        "title": "Forgot Password",
+        "subtitle": "Enter your registered email or phone for {tenantName}."
+      },
+      "otp": {
+        "title": "Enter OTP",
+        "subtitle": "We sent a verification code to {identifier}."
+      },
+      "reset": {
+        "title": "Set New Password",
+        "subtitle": "Create a new password for {identifier}."
+      },
+      "success": {
+        "title": "Password Updated",
+        "subtitle": "Your password was reset successfully. Sign in to continue."
+      }
+    }
+  },
+  "Nav": {
+    "brandName": "Construction ERP",
+    "brandSubtitle": "Operations control center",
+    "settingsLabel": "Settings",
+    "criticalAlerts": "{count} critical",
+    "groups": {
+      "Overview": "Overview",
+      "Operations": "Operations",
+      "Finance": "Finance",
+      "Admin": "Admin"
+    },
+    "routes": {
+      "dashboard": "Dashboard",
+      "projects": "Projects & Sites",
+      "weighbridge": "Construction Weigh Bridge",
+      "miningwb": "Mining Weigh Bridge",
+      "truckdiesel": "Truck Diesel Tracking",
+      "diesel": "Generator Diesel Monitor",
+      "production": "Manufacturing",
+      "truckload": "Truck Load Monitor",
+      "inventory": "Inventory & Stock",
+      "dispatch": "Dispatch Tracking",
+      "purchase": "Purchase Orders",
+      "grn": "Goods Received Notes",
+      "cementapproval": "Cement Approval",
+      "gantt": "Gantt Chart",
+      "payments": "Payments",
+      "ledger": "Ledger & Accounts",
+      "vendors": "Parties & Vendors",
+      "reports": "Reports & MIS",
+      "alerts": "Alerts & Notifications",
+      "users": "Users & Roles"
+    }
+  },
+  "Settings": {
+    "title": "ERP Settings",
+    "description": "Manage language, country, currency, and timezone preferences.",
+    "language": "Language",
+    "country": "Country",
+    "currency": "Currency",
+    "timezone": "Timezone",
+    "chooseLanguage": "Choose language",
+    "chooseCountry": "Choose country",
+    "chooseCurrency": "Choose currency",
+    "chooseTimezone": "Choose timezone",
+    "saveChanges": "Save Changes"
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "sections": {
+      "mining": "⛏ Mining & Weigh Bridge",
+      "manufacturing": "🏭 Manufacturing",
+      "construction": "🏗 Construction"
+    },
+    "kpi": {
+      "activeProjects": "Active Projects",
+      "totalBudget": "Total Budget",
+      "spentToDate": "Spent to Date",
+      "activeAlerts": "Active Alerts",
+      "lowStock": "Low Stock",
+      "pendingPayments": "Pending Payments",
+      "dieselAlerts": "Diesel Alerts",
+      "truckAlerts": "Truck Alerts"
+    },
+    "charts": {
+      "monthlySpend": "Monthly Spend vs Budget",
+      "costBreakdown": "Cost Breakdown"
+    },
+    "recentAlerts": "Recent Alerts",
+    "viewAll": "View All →",
+    "allNormal": "All systems normal",
+    "utilized": "{pct}% utilized",
+    "ofTotal": "of {n} total",
+    "needsAttention": "Needs attention",
+    "activeBatches": "2 active batches · {n} truck alerts",
+    "pendingApprovals": "{n} cement approval pending",
+    "crusherAlerts": "{n} crusher alert"
+  },
+  "Projects": {
+    "title": "Projects & Sites",
+    "newProject": "+ New Project",
+    "projectName": "Project Name",
+    "site": "Site",
+    "status": "Status",
+    "budget": "Budget",
+    "spent": "Spent",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "manager": "Manager",
+    "statuses": {
+      "active": "Active",
+      "completed": "Completed",
+      "onHold": "On Hold",
+      "cancelled": "Cancelled"
+    }
+  },
+  "Weighbridge": {
+    "title": "Construction Weigh Bridge",
+    "newEntry": "+ New Entry",
+    "vehicleNo": "Vehicle No.",
+    "material": "Material",
+    "grossWeight": "Gross Weight",
+    "tareWeight": "Tare Weight",
+    "netWeight": "Net Weight",
+    "date": "Date",
+    "site": "Site",
+    "supplier": "Supplier"
+  },
+  "MiningWeighbridge": {
+    "title": "Mining Weigh Bridge",
+    "newEntry": "+ New Entry",
+    "vehicleNo": "Vehicle No.",
+    "material": "Material",
+    "grossWeight": "Gross Weight",
+    "tareWeight": "Tare Weight",
+    "netWeight": "Net Weight",
+    "crusher": "Crusher",
+    "shift": "Shift",
+    "date": "Date"
+  },
+  "Diesel": {
+    "title": "Generator Diesel Monitor",
+    "newEntry": "+ New Entry",
+    "generator": "Generator",
+    "site": "Site",
+    "litres": "Litres",
+    "units": "Units Generated",
+    "efficiency": "Efficiency",
+    "date": "Date",
+    "status": "Status",
+    "statuses": {
+      "normal": "Normal",
+      "alert": "Alert",
+      "critical": "Critical"
+    }
+  },
+  "TruckDiesel": {
+    "title": "Truck Diesel Tracking",
+    "newEntry": "+ New Entry",
+    "truckNo": "Truck No.",
+    "driver": "Driver",
+    "litres": "Litres",
+    "kmReading": "KM Reading",
+    "site": "Site",
+    "date": "Date"
+  },
+  "Production": {
+    "title": "Manufacturing",
+    "newBatch": "+ New Batch",
+    "batchNo": "Batch No.",
+    "product": "Product",
+    "quantity": "Quantity",
+    "unit": "Unit",
+    "site": "Site",
+    "date": "Date",
+    "status": "Status",
+    "statuses": {
+      "active": "Active",
+      "completed": "Completed",
+      "alert": "Alert"
+    }
+  },
+  "TruckLoad": {
+    "title": "Truck Load Monitor",
+    "truckNo": "Truck No.",
+    "driver": "Driver",
+    "loadWeight": "Load Weight",
+    "expectedWeight": "Expected Weight",
+    "variance": "Variance",
+    "status": "Status",
+    "date": "Date",
+    "statuses": {
+      "ok": "OK",
+      "underloaded": "Underloaded",
+      "overloaded": "Overloaded"
+    }
+  },
+  "Inventory": {
+    "title": "Inventory & Stock",
+    "newItem": "+ New Item",
+    "item": "Item",
+    "category": "Category",
+    "quantity": "Quantity",
+    "unit": "Unit",
+    "reorderLevel": "Reorder Level",
+    "site": "Site",
+    "status": "Status",
+    "statuses": {
+      "ok": "OK",
+      "low": "Low Stock",
+      "critical": "Critical"
+    }
+  },
+  "Dispatch": {
+    "title": "Dispatch Tracking",
+    "newDispatch": "+ New Dispatch",
+    "vehicleNo": "Vehicle No.",
+    "destination": "Destination",
+    "material": "Material",
+    "quantity": "Quantity",
+    "dispatchDate": "Dispatch Date",
+    "status": "Status"
+  },
+  "PurchaseOrders": {
+    "title": "Purchase Orders",
+    "newOrder": "+ New Order",
+    "poNumber": "PO Number",
+    "vendor": "Vendor",
+    "items": "Items",
+    "amount": "Amount",
+    "date": "Date",
+    "status": "Status",
+    "statuses": {
+      "draft": "Draft",
+      "approved": "Approved",
+      "pending": "Pending",
+      "received": "Received",
+      "cancelled": "Cancelled"
+    }
+  },
+  "GRN": {
+    "title": "Goods Received Notes",
+    "newGRN": "+ New GRN",
+    "grnNumber": "GRN Number",
+    "poNumber": "PO Number",
+    "vendor": "Vendor",
+    "receivedDate": "Received Date",
+    "status": "Status"
+  },
+  "CementApproval": {
+    "title": "Cement Approval",
+    "newRequest": "+ New Request",
+    "site": "Site",
+    "quantity": "Quantity (Bags)",
+    "purpose": "Purpose",
+    "requestedBy": "Requested By",
+    "date": "Date",
+    "status": "Status",
+    "statuses": {
+      "pending": "Pending Approval",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    }
+  },
+  "Gantt": {
+    "title": "Gantt Chart",
+    "project": "Project",
+    "task": "Task",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "progress": "Progress",
+    "assignee": "Assignee",
+    "today": "Today"
+  },
+  "Payments": {
+    "title": "Payments",
+    "newPayment": "+ New Payment",
+    "party": "Party",
+    "amount": "Amount",
+    "mode": "Mode",
+    "date": "Date",
+    "reference": "Reference",
+    "status": "Status",
+    "statuses": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "paid": "Paid",
+      "rejected": "Rejected"
+    }
+  },
+  "Ledger": {
+    "title": "Ledger & Accounts",
+    "newEntry": "+ New Entry",
+    "date": "Date",
+    "party": "Party",
+    "description": "Description",
+    "debit": "Debit",
+    "credit": "Credit",
+    "balance": "Balance",
+    "type": "Type"
+  },
+  "Vendors": {
+    "title": "Parties & Vendors",
+    "newVendor": "+ New Vendor",
+    "name": "Name",
+    "type": "Type",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "city": "City",
+    "balance": "Balance",
+    "status": "Status"
+  },
+  "Reports": {
+    "title": "Reports & MIS",
+    "generate": "Generate Report",
+    "type": "Report Type",
+    "dateRange": "Date Range",
+    "site": "Site",
+    "format": "Format",
+    "download": "Download",
+    "preview": "Preview"
+  },
+  "Alerts": {
+    "title": "Alerts & Notifications",
+    "markAllRead": "Mark all as read",
+    "type": "Type",
+    "message": "Message",
+    "time": "Time",
+    "types": {
+      "danger": "Danger",
+      "warning": "Warning",
+      "info": "Info"
+    }
+  },
+  "Users": {
+    "title": "Users & Roles",
+    "newUser": "+ New User",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "site": "Site",
+    "status": "Status",
+    "lastLogin": "Last Login",
+    "statuses": {
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  }
+}

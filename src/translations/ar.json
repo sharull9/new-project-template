@@ -1,0 +1,446 @@
+{
+  "Common": {
+    "loading": "جارٍ التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "view": "عرض",
+    "create": "إنشاء",
+    "submit": "إرسال",
+    "back": "رجوع",
+    "next": "التالي",
+    "search": "بحث",
+    "filter": "تصفية",
+    "clearFilters": "مسح التصفية",
+    "applyFilters": "تطبيق التصفية",
+    "noResults": "لا توجد نتائج",
+    "required": "مطلوب",
+    "optional": "اختياري",
+    "approve": "موافقة",
+    "reject": "رفض",
+    "requestChanges": "طلب تعديلات",
+    "status": "الحالة",
+    "actions": "الإجراءات",
+    "close": "إغلاق",
+    "confirm": "تأكيد",
+    "error": "حدث خطأ",
+    "success": "نجاح",
+    "saveDraft": "حفظ كمسودة",
+    "submitForApproval": "إرسال للموافقة",
+    "all": "الكل",
+    "notProvided": "غير متوفر",
+    "uploadFile": "رفع ملف",
+    "changeFile": "تغيير الملف",
+    "removeFile": "حذف الملف",
+    "dragDropFile": "اسحب وأفلت أو انقر للرفع",
+    "or": "أو",
+    "viewAll": "عرض الكل",
+    "and": "و",
+    "export": "تصدير",
+    "reset": "إعادة تعيين",
+    "newEntry": "+ إضافة جديدة",
+    "from": "من",
+    "to": "إلى",
+    "today": "اليوم",
+    "last7Days": "آخر 7 أيام",
+    "last14Days": "آخر 14 يوم",
+    "last30Days": "آخر 30 يوم",
+    "last90Days": "آخر 90 يوم",
+    "custom": "مخصص"
+  },
+  "Auth": {
+    "signIn": "تسجيل الدخول",
+    "signInSubtitle": "مرحباً بعودتك إلى {tenantName}",
+    "signUp": "إنشاء حساب",
+    "signUpSubtitle": "انضم إلى {tenantName}",
+    "verifyAccount": "تحقق من الحساب",
+    "verifyAccountSubtitle": "أدخل رمز التحقق المرسل إلى {identifier}",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "you@example.com",
+    "emailOrPhone": "البريد الإلكتروني أو الهاتف",
+    "emailOrPhonePlaceholder": "email@example.com أو +1 555 0100",
+    "emailPhoneUsername": "البريد أو الهاتف أو اسم المستخدم",
+    "emailPhoneUsernamePlaceholder": "البريد أو الهاتف أو اسم المستخدم",
+    "fullName": "الاسم الكامل",
+    "fullNamePlaceholder": "أحمد محمد",
+    "phone": "رقم الهاتف",
+    "phonePlaceholder": "+1 555 0100",
+    "password": "كلمة المرور",
+    "newPassword": "كلمة المرور الجديدة",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "firstName": "الاسم الأول",
+    "firstNamePlaceholder": "أحمد",
+    "lastName": "اسم العائلة",
+    "lastNamePlaceholder": "محمد",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "signInLink": "تسجيل الدخول",
+    "signUpLink": "إنشاء حساب",
+    "termsConsent": "أوافق على شروط الخدمة وسياسة الخصوصية.",
+    "termsOfService": "شروط الخدمة",
+    "privacyPolicy": "سياسة الخصوصية",
+    "loginButton": "تسجيل الدخول",
+    "registerButton": "إنشاء حساب",
+    "sendOtpButton": "إرسال الرمز",
+    "verifyOtpButton": "تحقق من الرمز",
+    "resetPasswordButton": "إعادة تعيين كلمة المرور",
+    "resendOtp": "إعادة إرسال الرمز",
+    "otpCode": "رمز التحقق",
+    "backToLogin": "العودة إلى تسجيل الدخول",
+    "registerFailed": "فشل إنشاء الحساب",
+    "otpSendFailed": "تعذر إرسال رمز التحقق",
+    "otpVerifyFailed": "فشل التحقق من الرمز",
+    "otpResendFailed": "تعذر إعادة إرسال الرمز",
+    "resetPasswordFailed": "فشلت إعادة تعيين كلمة المرور",
+    "byClickingContinue": "بالنقر على متابعة، فإنك توافق على",
+    "forgotPasswordSteps": {
+      "identifier": {
+        "title": "نسيت كلمة المرور",
+        "subtitle": "أدخل بريدك الإلكتروني أو هاتفك المسجل في {tenantName}."
+      },
+      "otp": {
+        "title": "أدخل رمز التحقق",
+        "subtitle": "أرسلنا رمز التحقق إلى {identifier}."
+      },
+      "reset": {
+        "title": "تعيين كلمة مرور جديدة",
+        "subtitle": "أنشئ كلمة مرور جديدة لـ {identifier}."
+      },
+      "success": {
+        "title": "تم تحديث كلمة المرور",
+        "subtitle": "تمت إعادة تعيين كلمة المرور بنجاح. سجل الدخول للمتابعة."
+      }
+    }
+  },
+  "Nav": {
+    "brandName": "نظام ERP للإنشاءات",
+    "brandSubtitle": "مركز التحكم في العمليات",
+    "settingsLabel": "الإعدادات",
+    "criticalAlerts": "{count} بالغ الأهمية",
+    "groups": {
+      "Overview": "نظرة عامة",
+      "Operations": "العمليات",
+      "Finance": "المالية",
+      "Admin": "الإدارة"
+    },
+    "routes": {
+      "dashboard": "لوحة التحكم",
+      "projects": "المشاريع والمواقع",
+      "weighbridge": "جسر وزن الإنشاءات",
+      "miningwb": "جسر وزن التعدين",
+      "truckdiesel": "تتبع ديزل الشاحنات",
+      "diesel": "مراقبة ديزل المولدات",
+      "production": "التصنيع",
+      "truckload": "مراقبة حمولة الشاحنات",
+      "inventory": "المخزون والمستودعات",
+      "dispatch": "تتبع الشحنات",
+      "purchase": "أوامر الشراء",
+      "grn": "إشعارات استلام البضائع",
+      "cementapproval": "موافقة الأسمنت",
+      "gantt": "مخطط غانت",
+      "payments": "المدفوعات",
+      "ledger": "دفتر الحسابات",
+      "vendors": "الأطراف والموردون",
+      "reports": "التقارير والإحصاءات",
+      "alerts": "التنبيهات والإشعارات",
+      "users": "المستخدمون والأدوار"
+    }
+  },
+  "Settings": {
+    "title": "إعدادات النظام",
+    "description": "إدارة تفضيلات اللغة والبلد والعملة والمنطقة الزمنية.",
+    "language": "اللغة",
+    "country": "البلد",
+    "currency": "العملة",
+    "timezone": "المنطقة الزمنية",
+    "chooseLanguage": "اختر اللغة",
+    "chooseCountry": "اختر البلد",
+    "chooseCurrency": "اختر العملة",
+    "chooseTimezone": "اختر المنطقة الزمنية",
+    "saveChanges": "حفظ التغييرات"
+  },
+  "Dashboard": {
+    "title": "لوحة التحكم",
+    "sections": {
+      "mining": "⛏ التعدين وجسر الوزن",
+      "manufacturing": "🏭 التصنيع",
+      "construction": "🏗 الإنشاءات"
+    },
+    "kpi": {
+      "activeProjects": "المشاريع النشطة",
+      "totalBudget": "إجمالي الميزانية",
+      "spentToDate": "المُنفق حتى الآن",
+      "activeAlerts": "التنبيهات النشطة",
+      "lowStock": "مخزون منخفض",
+      "pendingPayments": "مدفوعات معلقة",
+      "dieselAlerts": "تنبيهات الديزل",
+      "truckAlerts": "تنبيهات الشاحنات"
+    },
+    "charts": {
+      "monthlySpend": "الإنفاق الشهري مقابل الميزانية",
+      "costBreakdown": "توزيع التكاليف"
+    },
+    "recentAlerts": "التنبيهات الأخيرة",
+    "viewAll": "عرض الكل ←",
+    "allNormal": "جميع الأنظمة تعمل بشكل طبيعي",
+    "utilized": "{pct}% مستخدم",
+    "ofTotal": "من أصل {n}",
+    "needsAttention": "يحتاج إلى اهتمام",
+    "activeBatches": "دفعتان نشطتان · {n} تنبيه شاحنة",
+    "pendingApprovals": "{n} طلب أسمنت معلق",
+    "crusherAlerts": "{n} تنبيه كسارة"
+  },
+  "Projects": {
+    "title": "المشاريع والمواقع",
+    "newProject": "+ مشروع جديد",
+    "projectName": "اسم المشروع",
+    "site": "الموقع",
+    "status": "الحالة",
+    "budget": "الميزانية",
+    "spent": "المُنفق",
+    "startDate": "تاريخ البدء",
+    "endDate": "تاريخ الانتهاء",
+    "manager": "المدير",
+    "statuses": {
+      "active": "نشط",
+      "completed": "مكتمل",
+      "onHold": "معلق",
+      "cancelled": "ملغى"
+    }
+  },
+  "Weighbridge": {
+    "title": "جسر وزن الإنشاءات",
+    "newEntry": "+ إضافة جديدة",
+    "vehicleNo": "رقم المركبة",
+    "material": "المادة",
+    "grossWeight": "الوزن الإجمالي",
+    "tareWeight": "وزن الحاوية",
+    "netWeight": "الوزن الصافي",
+    "date": "التاريخ",
+    "site": "الموقع",
+    "supplier": "المورد"
+  },
+  "MiningWeighbridge": {
+    "title": "جسر وزن التعدين",
+    "newEntry": "+ إضافة جديدة",
+    "vehicleNo": "رقم المركبة",
+    "material": "المادة",
+    "grossWeight": "الوزن الإجمالي",
+    "tareWeight": "وزن الحاوية",
+    "netWeight": "الوزن الصافي",
+    "crusher": "الكسارة",
+    "shift": "الوردية",
+    "date": "التاريخ"
+  },
+  "Diesel": {
+    "title": "مراقبة ديزل المولدات",
+    "newEntry": "+ إضافة جديدة",
+    "generator": "المولد",
+    "site": "الموقع",
+    "litres": "اللترات",
+    "units": "الوحدات المولدة",
+    "efficiency": "الكفاءة",
+    "date": "التاريخ",
+    "status": "الحالة",
+    "statuses": {
+      "normal": "طبيعي",
+      "alert": "تنبيه",
+      "critical": "حرج"
+    }
+  },
+  "TruckDiesel": {
+    "title": "تتبع ديزل الشاحنات",
+    "newEntry": "+ إضافة جديدة",
+    "truckNo": "رقم الشاحنة",
+    "driver": "السائق",
+    "litres": "اللترات",
+    "kmReading": "قراءة العداد",
+    "site": "الموقع",
+    "date": "التاريخ"
+  },
+  "Production": {
+    "title": "التصنيع",
+    "newBatch": "+ دفعة جديدة",
+    "batchNo": "رقم الدفعة",
+    "product": "المنتج",
+    "quantity": "الكمية",
+    "unit": "الوحدة",
+    "site": "الموقع",
+    "date": "التاريخ",
+    "status": "الحالة",
+    "statuses": {
+      "active": "نشط",
+      "completed": "مكتمل",
+      "alert": "تنبيه"
+    }
+  },
+  "TruckLoad": {
+    "title": "مراقبة حمولة الشاحنات",
+    "truckNo": "رقم الشاحنة",
+    "driver": "السائق",
+    "loadWeight": "وزن الحمولة",
+    "expectedWeight": "الوزن المتوقع",
+    "variance": "الفارق",
+    "status": "الحالة",
+    "date": "التاريخ",
+    "statuses": {
+      "ok": "مقبول",
+      "underloaded": "أقل من المطلوب",
+      "overloaded": "أكثر من المطلوب"
+    }
+  },
+  "Inventory": {
+    "title": "المخزون والمستودعات",
+    "newItem": "+ عنصر جديد",
+    "item": "العنصر",
+    "category": "الفئة",
+    "quantity": "الكمية",
+    "unit": "الوحدة",
+    "reorderLevel": "مستوى إعادة الطلب",
+    "site": "الموقع",
+    "status": "الحالة",
+    "statuses": {
+      "ok": "مقبول",
+      "low": "مخزون منخفض",
+      "critical": "حرج"
+    }
+  },
+  "Dispatch": {
+    "title": "تتبع الشحنات",
+    "newDispatch": "+ شحنة جديدة",
+    "vehicleNo": "رقم المركبة",
+    "destination": "الوجهة",
+    "material": "المادة",
+    "quantity": "الكمية",
+    "dispatchDate": "تاريخ الشحن",
+    "status": "الحالة"
+  },
+  "PurchaseOrders": {
+    "title": "أوامر الشراء",
+    "newOrder": "+ طلب جديد",
+    "poNumber": "رقم أمر الشراء",
+    "vendor": "المورد",
+    "items": "العناصر",
+    "amount": "المبلغ",
+    "date": "التاريخ",
+    "status": "الحالة",
+    "statuses": {
+      "draft": "مسودة",
+      "approved": "موافق عليه",
+      "pending": "معلق",
+      "received": "مستلم",
+      "cancelled": "ملغى"
+    }
+  },
+  "GRN": {
+    "title": "إشعارات استلام البضائع",
+    "newGRN": "+ إشعار جديد",
+    "grnNumber": "رقم الإشعار",
+    "poNumber": "رقم أمر الشراء",
+    "vendor": "المورد",
+    "receivedDate": "تاريخ الاستلام",
+    "status": "الحالة"
+  },
+  "CementApproval": {
+    "title": "موافقة الأسمنت",
+    "newRequest": "+ طلب جديد",
+    "site": "الموقع",
+    "quantity": "الكمية (أكياس)",
+    "purpose": "الغرض",
+    "requestedBy": "مقدم الطلب",
+    "date": "التاريخ",
+    "status": "الحالة",
+    "statuses": {
+      "pending": "في انتظار الموافقة",
+      "approved": "موافق عليه",
+      "rejected": "مرفوض"
+    }
+  },
+  "Gantt": {
+    "title": "مخطط غانت",
+    "project": "المشروع",
+    "task": "المهمة",
+    "startDate": "تاريخ البدء",
+    "endDate": "تاريخ الانتهاء",
+    "progress": "التقدم",
+    "assignee": "المسؤول",
+    "today": "اليوم"
+  },
+  "Payments": {
+    "title": "المدفوعات",
+    "newPayment": "+ دفعة جديدة",
+    "party": "الطرف",
+    "amount": "المبلغ",
+    "mode": "طريقة الدفع",
+    "date": "التاريخ",
+    "reference": "المرجع",
+    "status": "الحالة",
+    "statuses": {
+      "pending": "معلق",
+      "approved": "موافق عليه",
+      "paid": "مدفوع",
+      "rejected": "مرفوض"
+    }
+  },
+  "Ledger": {
+    "title": "دفتر الحسابات",
+    "newEntry": "+ قيد جديد",
+    "date": "التاريخ",
+    "party": "الطرف",
+    "description": "الوصف",
+    "debit": "مدين",
+    "credit": "دائن",
+    "balance": "الرصيد",
+    "type": "النوع"
+  },
+  "Vendors": {
+    "title": "الأطراف والموردون",
+    "newVendor": "+ مورد جديد",
+    "name": "الاسم",
+    "type": "النوع",
+    "contact": "جهة الاتصال",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "city": "المدينة",
+    "balance": "الرصيد",
+    "status": "الحالة"
+  },
+  "Reports": {
+    "title": "التقارير والإحصاءات",
+    "generate": "إنشاء تقرير",
+    "type": "نوع التقرير",
+    "dateRange": "نطاق التاريخ",
+    "site": "الموقع",
+    "format": "الصيغة",
+    "download": "تنزيل",
+    "preview": "معاينة"
+  },
+  "Alerts": {
+    "title": "التنبيهات والإشعارات",
+    "markAllRead": "تحديد الكل كمقروء",
+    "type": "النوع",
+    "message": "الرسالة",
+    "time": "الوقت",
+    "types": {
+      "danger": "خطر",
+      "warning": "تحذير",
+      "info": "معلومة"
+    }
+  },
+  "Users": {
+    "title": "المستخدمون والأدوار",
+    "newUser": "+ مستخدم جديد",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "role": "الدور",
+    "site": "الموقع",
+    "status": "الحالة",
+    "lastLogin": "آخر تسجيل دخول",
+    "statuses": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    }
+  }
+}
