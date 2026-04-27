@@ -53,18 +53,18 @@ export default function RootLayout({
             geistSans.variable,
             geistMono.variable,
             figtree.variable,
-            "font-sans antialiased min-h-dvh"
+            "font-sans antialiased min-h-dvh h-dvh"
           )}
         >
-          <TranslationProvider>
-            <NuqsProvider>
-              <ThemeProvider>
+          <ThemeProvider>
+            <TranslationProvider>
+              <NuqsProvider>
                 <QueryProvider>
                   <UIProvider>{children}</UIProvider>
                 </QueryProvider>
-              </ThemeProvider>
-            </NuqsProvider>
-          </TranslationProvider>
+              </NuqsProvider>
+            </TranslationProvider>
+          </ThemeProvider>
         </body>
       </LocaleLayout>
     </Suspense>

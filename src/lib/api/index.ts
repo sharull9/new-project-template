@@ -36,3 +36,9 @@ const attachAuthInterceptor = (client: typeof httpClient) => {
 
 attachAuthInterceptor(httpClient);
 attachAuthInterceptor(uploadClient);
+
+import { authApi } from "@/modules/auth/api";
+
+export const api = {
+  auth: authApi,
+} as const;
